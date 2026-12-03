@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classroom Science Simulations & Tools</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.5;
+    }
+    h1 { color: #0f172a; margin-bottom: 8px; }
+    p.subtitle { color: #475569; margin-bottom: 32px; }
+    .grid {
+      display: grid;
+      gap: 16px;
+    }
+    a.card {
+      display: block;
+      padding: 20px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    a.card:hover {
+      border-color: #2563eb;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
+    }
+    .card h2 {
+      margin: 0 0 6px 0;
+      font-size: 1.15rem;
+      color: #2563eb;
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #475569;
+    }
+  </style>
+</head>
+<body>
+  <h1>Classroom Interactive Simulations</h1>
+  <p class="subtitle">Browser-based science simulations and teaching tools. No login or student data required.</p>
+
+  <div class="grid">
+    <a class="card" href="https://teach-tools.github.io/Create-A-Kid-Genetic-Simulator/">
+      <h2>Create-A-Kid Genetic Simulator</h2>
+      <p>Interactive genetics and inheritance simulation.</p>
+    </a>
+
+    <a class="card" href="https://teach-tools.github.io/Epigenetics-Gene-Expression-Simulation/">
+      <h2>Epigenetics &amp; Gene Expression Simulation</h2>
+      <p>Explore how environmental factors affect gene expression.</p>
+    </a>
+
+    <a class="card" href="https://teach-tools.github.io/Bohr-Atom-Light-Emission-Absorption/">
+      <h2>Bohr Atom: Light Emission &amp; Absorption</h2>
+      <p>Model electron energy levels and photon emission/absorption.</p>
+    </a>
+
+    <a class="card" href="https://teach-tools.github.io/Xeno-Munch/">
+      <h2>Xeno Munch</h2>
+      <p>Interactive biology and ecology simulation.</p>
+    </a>
+
+    <a class="card" href="https://teach-tools.github.io/Student-Supports-Prompt-Builder/">
+      <h2>Student Supports Prompt Builder</h2>
+      <p>Scaffolded prompt generation tool for classroom support.</p>
+    </a>
+
+    <a class="card" href="https://teach-tools.github.io/AI-Prompt-Builder-for-Teachers/">
+      <h2>AI Prompt Builder for Teachers</h2>
+      <p>Structured prompt builder designed for educators.</p>
+    </a>
+  </div>
+</body>
+</html>
